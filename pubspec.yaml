@@ -1,0 +1,99 @@
+name: altcomms
+description: "AltComms — Professional AAC Communication Platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^14.6.1
+
+  # Storage — Structured
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  path_provider: ^2.1.5
+
+  # Storage — Key-Value
+  shared_preferences: ^2.3.2
+
+  # Storage — Secure (PINs, biometrics)
+  flutter_secure_storage: ^9.2.4
+
+  # Networking
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.1
+
+  # Text-to-Speech
+  flutter_tts: ^4.2.0
+
+  # UI — Images
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+
+  # UI — Utilities
+  shimmer: ^3.0.0
+
+  # Media Input
+  image_picker: ^1.1.2
+  file_picker: ^8.1.4
+
+  # File Utilities
+  archive: ^4.0.2
+  share_plus: ^10.1.2
+  mime: ^1.0.6
+
+  # Security
+  local_auth: ^2.3.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Analytics Charts
+  fl_chart: ^0.69.0
+
+  # URL launching (tel:, mailto:, https:)
+  url_launcher: ^6.3.1
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.1
+  equatable: ^2.0.7
+  collection: ^1.19.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/symbols/
+    - assets/fonts/
+
+  # Fonts: add OpenDyslexic-Regular.otf / Bold / Italic to assets/fonts/ and
+  # un-comment the block below to enable the dyslexia-friendly font option.
+  # fonts:
+  #   - family: OpenDyslexic
+  #     fonts:
+  #       - asset: assets/fonts/OpenDyslexic-Regular.otf
+  #       - asset: assets/fonts/OpenDyslexic-Bold.otf
+  #         weight: 700
+  #       - asset: assets/fonts/OpenDyslexic-Italic.otf
+  #         style: italic
