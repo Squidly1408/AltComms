@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 /// Central colour palette for AltComms.
 /// All colours are WCAG 2.2 checked. Semantic colours map to the active scheme.
 abstract final class AppColors {
-  // ── Brand ─────────────────────────────────────────────────────────────────
-  static const brandPrimary = Color(0xFF1565C0); // Blue 800
-  static const brandPrimaryLight = Color(0xFF1E88E5); // Blue 600
-  static const brandPrimaryDark = Color(0xFF0D47A1); // Blue 900
-  static const brandAccent = Color(0xFF00ACC1); // Cyan 600
+  // ── Brand (monochromatic identity — matches the black/white app icon) ─────
+  static const brandPrimary = Color(0xFF1A1A2E); // Deep midnight
+  static const brandPrimaryLight = Color(0xFF2A2A45); // Lighter midnight
+  static const brandPrimaryDark = Color(0xFF0D0D1E); // Near-black
+  static const brandAccent = Color(0xFF4F46E5); // Indigo 600
 
   // ── Neutral ───────────────────────────────────────────────────────────────
   static const neutral50 = Color(0xFFFAFAFA);
@@ -63,8 +63,8 @@ abstract final class AppColors {
   static const categoryMiscText = Color(0xFFFFFFFF);
 
   // ── Message bar ───────────────────────────────────────────────────────────
-  static const messageBarBackground = Color(0xFF1A237E);
-  static const messageBarChip = Color(0xFF283593);
+  static const messageBarBackground = Color(0xFF0E0E22); // Near-black midnight
+  static const messageBarChip = Color(0xFF1C1C3A);
   static const messageBarChipText = Color(0xFFFFFFFF);
   static const speakButton = Color(0xFF2E7D32);
   static const speakButtonText = Color(0xFFFFFFFF);
@@ -89,7 +89,7 @@ abstract final class AppColors {
 /// Resolved from the active theme; never hardcode raw colours in widgets.
 extension AppColorsScheme on ColorScheme {
   Color get messageBarBg => brightness == Brightness.dark
-      ? const Color(0xFF0D1B4B)
+      ? const Color(0xFF0A0A1A)
       : AppColors.messageBarBackground;
 
   Color get symbolDefaultBg => brightness == Brightness.dark

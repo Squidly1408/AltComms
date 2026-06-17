@@ -1,7 +1,8 @@
 # AltComms
 
-<!-- Logo placeholder: replace with actual app icon once available -->
-<!-- ![AltComms Logo](assets/images/logo.png) -->
+<!-- App Banner -->
+
+![AltComms Logo](./assets/images/app_images/app_banner.svg)
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.41.4-blue?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.11.1-0175C2?logo=dart)
@@ -32,6 +33,7 @@ AltComms is a full-featured AAC application built to be a genuine free alternati
 ## Features
 
 ### Core Communication
+
 - **Symbol board** — grid-based AAC boards with ARASAAC symbol library integration, board navigation, and custom board creation
 - **Keyboard mode** — type-to-speak with a full keyboard, accessible inline via the bottom navigation bar
 - **Word prediction** — offline bigram engine that learns from usage patterns without sending data anywhere
@@ -39,40 +41,48 @@ AltComms is a full-featured AAC application built to be a genuine free alternati
 - **Board editor** — create, rearrange, and customise boards and symbols
 
 ### Profiles
+
 - Multiple profiles per device — each user gets their own communication setup
 - Custom avatars for easy profile identification
 - Per-profile settings: button shape, label position, TTS voice, and accent colour
 
 ### Quick Communication
+
 - **Quick phrases** — save frequently used phrases for one-tap access
 - **Emergency flag** — mark critical phrases for prominent display
 - **Emergency page** — full-screen, high-contrast, one-tap emergency communication with direct `tel:` dialling
 
 ### Emotional & Sensory Communication
+
 - **Feelings / Emotions** — 16-emotion grid for expressing how you feel
 - **Pain scale** — visual pain rating tool
 - **Sensory meter** — communicate sensory overload levels
 
 ### Neurodiversity Support (My State)
+
 - **Energy tracker** — show current energy levels
 - **Social battery** — indicate how much social interaction you can handle
 - **Crisis mode** — simplified interface for high-stress moments
 
 ### Healthcare
+
 - Dedicated boards for symptoms, doctor visits, hospital stays, and emergencies
 - Structured vocabulary for medical appointments
 
 ### Planning & Learning
+
 - **Visual schedules** — daily routines with emoji support
 - **Social stories** — prepare for new situations with a page-by-page story viewer
 - **Education** — flashcard system, core word reference, and progress tracking
 
 ### Analytics & Caregiver Tools
+
 - **Usage analytics** — charts of communication patterns and vocabulary use (powered by fl_chart)
 - **Caregiver dashboard** — goal tracking, vocabulary growth reports, and SLP guidance
 - **Goal tracking** — set and monitor communication goals
 
 ### Accessibility & Customisation
+
 - **5 themes** — System, Light, Dark, High Contrast, and Calm
 - **Dyslexia-friendly font** — OpenDyslexic support (see [Configuration](#configuration))
 - **Switch scanning** — auto-advance symbol scanning with configurable interval
@@ -80,6 +90,7 @@ AltComms is a full-featured AAC application built to be a genuine free alternati
 - **Reduce motion** — disable animations for sensory sensitivity
 
 ### Data & Security
+
 - **Backup / Restore** — ZIP-based export and import of all data
 - **PIN lock** — protect profiles with a PIN
 - **Biometric unlock** — fingerprint / Face ID unlock
@@ -97,12 +108,12 @@ AltComms is a full-featured AAC application built to be a genuine free alternati
 
 ### Prerequisites
 
-| Requirement | Minimum version |
-|---|---|
-| Flutter | 3.41.4 |
-| Dart | 3.11.1 |
-| Android SDK | API 21 (Android 5.0) |
-| Xcode | 15+ (for iOS / macOS builds) |
+| Requirement | Minimum version              |
+| ----------- | ---------------------------- |
+| Flutter     | 3.41.4                       |
+| Dart        | 3.11.1                       |
+| Android SDK | API 21 (Android 5.0)         |
+| Xcode       | 15+ (for iOS / macOS builds) |
 
 Install Flutter by following the [official Flutter installation guide](https://docs.flutter.dev/get-started/install).
 
@@ -188,28 +199,28 @@ lib/
 
 ### Key technology decisions
 
-| Concern | Choice | Reason |
-|---|---|---|
+| Concern          | Choice                              | Reason                                                     |
+| ---------------- | ----------------------------------- | ---------------------------------------------------------- |
 | State management | Riverpod 2.6.1 (manual, no codegen) | Compile-safe providers, testable, no build_runner overhead |
-| Navigation | GoRouter 14.x | Declarative deep-link-ready routing |
-| Local storage | sqflite | Mature SQLite wrapper, works on all platforms except web |
-| TTS | flutter_tts | Wraps native TTS on every platform |
-| Charts | fl_chart | Lightweight, no network dependency |
-| Secure storage | flutter_secure_storage | Keychain / Keystore backed PIN storage |
-| Biometrics | local_auth | Fingerprint / Face ID via platform APIs |
+| Navigation       | GoRouter 14.x                       | Declarative deep-link-ready routing                        |
+| Local storage    | sqflite                             | Mature SQLite wrapper, works on all platforms except web   |
+| TTS              | flutter_tts                         | Wraps native TTS on every platform                         |
+| Charts           | fl_chart                            | Lightweight, no network dependency                         |
+| Secure storage   | flutter_secure_storage              | Keychain / Keystore backed PIN storage                     |
+| Biometrics       | local_auth                          | Fingerprint / Face ID via platform APIs                    |
 
 ---
 
 ## Platform Support
 
-| Platform | Status |
-|---|---|
-| Android | Supported |
-| iOS | Supported |
-| Web | Supported |
-| Windows | Supported |
-| macOS | Supported |
-| Linux | Supported |
+| Platform | Status              |
+| -------- | ------------------- |
+| Android  | Supported           |
+| iOS      | Supported           |
+| Web      | Supported           |
+| Windows  | Supported           |
+| macOS    | Supported           |
+| Linux    | Supported           |
 | ChromeOS | Runs as Android app |
 
 > Note: switch scanning and biometric unlock depend on platform hardware availability.
