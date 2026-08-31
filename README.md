@@ -1,8 +1,6 @@
+![AltComms Banner](./.github/banner.png)
+
 # AltComms
-
-<!-- App Banner -->
-
-![AltComms Logo](./assets/images/app_images/app_banner.svg)
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.41.4-blue?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-3.11.1-0175C2?logo=dart)
